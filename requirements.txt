@@ -1,0 +1,9 @@
+# Versions used for the tests and the smoke run (Python 3.13).
+numpy==2.5.3
+pretty_midi==0.2.11.post0
+music21==10.5.2
+mido==1.3.3
+matplotlib==3.11.2
+pytest==9.1.1
+# Optional, only for encode() which returns a torch tensor:
+# torch==2.15.0
